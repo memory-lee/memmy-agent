@@ -49,10 +49,6 @@ on:
 permissions:
   contents: read
 
-env:
-  # Linux CLI embeddings use the CPU provider in build and install smoke jobs.
-  ONNXRUNTIME_NODE_INSTALL_CUDA: skip
-
 jobs:
   build:
     runs-on: ubuntu-24.04
